@@ -10,7 +10,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-yourwebsite.com-007ACC?style=for-the-badge&logo=google-sites&logoColor=white)](https://yourwebsite.com)  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/praveenkumar-rj)  
 [![Email](https://img.shields.io/badge/Email-praveenrangasamy41@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:praveenrangasamy41@gmail.com)  
-[![GitHub](https://img.shields.io/badge/GitHub-praveenkumar-rj-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/praveenkumar-rj)
+
 
 </div>
 
