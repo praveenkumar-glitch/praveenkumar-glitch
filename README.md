@@ -1,87 +1,84 @@
-<h1 align="center">Hi 👋, I'm Praveen Kumar R</h1>
-<h3 align="center">Java Full Stack Developer | Spring Boot • React • MySQL • REST APIs</h3>
+<div align="center">
 
----
+# 👋 **Hi, I'm Praveen Kumar R**  
+![Java Full Stack](https://img.shields.io/badge/Java%20Full%20Stack-007ACC?style=for-the-badge&logo=java&logoColor=white)
 
-## 🚀 About Me
-I'm a passionate **Java Full Stack Developer** experienced in building scalable back-end systems and responsive front-end interfaces.
-
-I work with:
-- Java, Spring Boot, REST APIs  
-- React, JavaScript, HTML, CSS, Bootstrap  
-- MySQL, database design, and performance optimization  
-
----
-
-## 🛠️ Skills & Technologies
-
-<p align="center">
-  <!-- Languages -->
-  <img src="https://skillicons.dev/icons?i=java" height="50" />
-  <img src="https://skillicons.dev/icons?i=js" height="50" />
-  <img src="https://skillicons.dev/icons?i=html" height="50" />
-  <img src="https://skillicons.dev/icons?i=css" height="50" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="50" />
+<p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=007ACC&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Skilled+in+Java%2C+Spring+Boot%2C+React;Building+scalable+REST+APIs+and+responsive+UIs;Passionate+about+clean%2C+efficient+code" alt="Typing Animation" />
 </p>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-yourwebsite.com-007ACC?style=for-the-badge&logo=google-sites&logoColor=white)](https://yourwebsite.com)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/praveenkumar-rj)  
+[![Email](https://img.shields.io/badge/Email-praveenrangasamy41@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:praveenrangasamy41@gmail.com)  
+[![GitHub](https://img.shields.io/badge/GitHub-praveenkumar-rj-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/praveenkumar-rj)
+
+</div>
+
+---
+
+## ✨ **About Me**
+
+**🌟 Java Full Stack Developer from Tiruppur** [attached_file:1]
+
+Passionate about building scalable full-stack applications using modern technologies. Experienced in Java, Spring Boot, React, and MySQL with focus on responsive UIs and efficient REST APIs. Currently working at GT Software. [attached_file:1]
+
+- 🎓 **B.Sc Information Technology** | KG College (2020-2023, GPA: 6.8/10.0) [attached_file:1]
+- 💼 **Java Full Stack Developer** | GT Software (July 2025 - Present) [attached_file:1]
+- 📱 **+91 9360380597** | praveenrangasamy41@gmail.com [attached_file:1]
+
+---
+
+## 🛠️ **Technical Skills**
+
+<img src="https://skillicons.dev/icons?i=java,spring,react,mysql,js,html,css,bootstrap,git,vscode,intellij" alt="Skills Icons" width="700" />
+
+**Languages & Frameworks:**
+- Java, Spring Boot, React, JavaScript [attached_file:1]
+- HTML, CSS, Bootstrap [attached_file:1]
+
+**Databases & Tools:**
+- MySQL (Queries, Table Design, Optimization) [attached_file:1]
+- Git/GitHub, VS Code, IntelliJ, Eclipse [attached_file:1]
+
+**Key Concepts:**
+- RESTful APIs, OOP, Agile, Responsive Design [attached_file:1]
+
+---
+
+## 🚀 **Featured Projects**
+
+| Project | Description | Tech Stack |
+|---------|-------------|------------|
+| **College Bus Tracking** | Real-time bus tracking with Google Maps integration for students & admins | Java, Spring Boot, MySQL, HTML/CSS/Bootstrap, Google Maps API [attached_file:1] |
+| **Food Delivery App** | Custom eCommerce website using premium templates | HTML, CSS, Bootstrap [attached_file:1] |
+| **Uber Ride Suggestion** | Responsive ride options interface with modern card-based UI | HTML, CSS, Bootstrap [attached_file:1] |
+| **Facebook Login Clone** | Pixel-perfect responsive Facebook login page | HTML, CSS [attached_file:1] |
+
+---
+
+## 📫 **Let's Connect!**
+
 <p align="center">
-  <!-- Frameworks & Tools -->
-  <img src="https://skillicons.dev/icons?i=spring" height="50" />
-  <img src="https://skillicons.dev/icons?i=react" height="50" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="50" />
-  <img src="https://skillicons.dev/icons?i=git" height="50" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="50" />
-  <img src="https://skillicons.dev/icons?i=intellij" height="50" />
-  <img src="https://skillicons.dev/icons?i=eclipse" height="50" />
+<a href="mailto:praveenrangasamy41@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+<a href="https://linkedin.com/in/praveenkumar-rj">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="https://github.com/praveenkumar-rj">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+<a href="https://yourwebsite.com">
+<img src="https://img.shields.io/badge/Portfolio-007ACC?style=for-the-badge&logo=google-sites&logoColor=white" alt="Portfolio">
+</a>
 </p>
 
----
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=praveenkumar-rj&color=007ACC&style=flat-square" alt="Profile Views" />
+<br><br>
 
-## 📌 Featured Projects
-
-### 🔹 **College Bus Tracking System**
-Real-time bus tracking using:
-- Java (Spring Boot)  
-- MySQL  
-- Google Maps API  
-- Bootstrap  
-👉 Repo: `github.com/name/repo` (add link to update)
+</div>
 
 ---
 
-### 🔹 **Uber Ride Suggestion Page**
-Responsive Uber-style ride suggestion interface.
-- HTML, CSS, Bootstrap  
 
----
-
-### 🔹 **Facebook Login Page Clone**
-Responsive Facebook login UI clone.
-- HTML, CSS  
-
----
-
-### 🔹 **Food Delivery App**
-Customizable eCommerce-style food delivery website.  
-👉 Repo: https://github.com/praveenkumar-glitch/fresheat-food-restaurant.git
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=praveenkumar-glitch&show_icons=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=praveenkumar-glitch&layout=compact" height="150" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-- 📧 Email: **praveenrangasamy41@gmail.com**  
-- 💼 LinkedIn: https://www.linkedin.com/in/praveenkumar-rj/  
-- 🧑‍💻 GitHub: https://github.com/praveenkumar-glitch  
-
----
-
-⭐ **Thanks for visiting my profile!**  
